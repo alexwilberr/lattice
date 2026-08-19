@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Lattice traces (may contain sensitive data)
+lattice_traces/
+
+# Environment
+.env
+*.env
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE
+.cursor/
+.vscode/
